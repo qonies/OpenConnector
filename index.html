@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenConnector — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2.5rem 1.25rem 4rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    background: #fbfbfd; color: #1d1d1f;
+  }
+  main { max-width: 46rem; margin: 0 auto; }
+  header { display: flex; flex-wrap: wrap; gap: 1rem; align-items: baseline; justify-content: space-between; }
+  .brand { font-size: 1.35rem; font-weight: 700; letter-spacing: -.01em; }
+  .switcher { display: flex; gap: .5rem; }
+  .switcher button {
+    font: inherit; font-size: .85rem; padding: .3rem .7rem; border-radius: 999px;
+    border: 1px solid #d2d2d7; background: #fff; color: #1d1d1f; cursor: pointer;
+  }
+  .switcher button.active { background: #1d1d1f; border-color: #1d1d1f; color: #fff; }
+  .meta { margin: .35rem 0 2rem; color: #6e6e73; font-size: .9rem; }
+  h2 { font-size: 1.05rem; margin: 2rem 0 .6rem; letter-spacing: -.01em; }
+  p, li { color: #333336; }
+  ul { padding-left: 1.15rem; margin: .5rem 0 1rem; }
+  li { margin: .35rem 0; }
+  code { font: .92em ui-monospace, SFMono-Regular, Menlo, monospace; background: #f0f0f4; padding: .1em .35em; border-radius: 4px; }
+  a { color: #0066cc; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid #e5e5ea; color: #6e6e73; font-size: .85rem; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0b0b0d; color: #f5f5f7; }
+    .switcher button { background: #1c1c1e; border-color: #3a3a3c; color: #f5f5f7; }
+    .switcher button.active { background: #f5f5f7; border-color: #f5f5f7; color: #0b0b0d; }
+    p, li { color: #d8d8dd; }
+    code { background: #1c1c1e; }
+    a { color: #4da3ff; }
+    footer { border-color: #2c2c2e; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">OpenConnector</div>
+    <div class="switcher" role="group" aria-label="Language"><button type="button" data-lang="en" class="active">English</button><button type="button" data-lang="zh-Hans">简体中文</button><button type="button" data-lang="zh-Hant">繁體中文</button></div>
+  </header>
+  <p class="meta">Privacy Policy · 隐私政策 · 隱私權政策</p>
+<section class="lang" id="lang-en" lang="en">
+<p><em>Last updated: 29 November 2026</em></p>
+<p>OpenConnector is an iOS client for OpenCode, an open-source AI coding agent that you run on your own computer or server. This policy explains what the app does with your information.</p>
+<h2>Summary</h2>
+<ul>
+<li><strong>We do not collect your data.</strong> The app contains no analytics, advertising or crash-reporting SDK, and it sends nothing to the developer.</li>
+<li><strong>Your server credentials stay on your device</strong> (in the iOS Keychain) and are only sent to the server you configure.</li>
+<li><strong>We do not track you</strong> across apps or websites.</li>
+</ul>
+<h2>Information the app stores on your device</h2>
+<ul>
+<li><strong>Server credentials</strong> (server address, username, password or pairing token) — stored in the iOS Keychain. They are never uploaded to the developer.</li>
+<li><strong>Server and session metadata</strong> (server names, the session list shown in the app) and <strong>settings</strong> (notification rules, quiet hours, text size, etc.) — stored locally in the app&#x27;s database.</li>
+<li><strong>Prompt drafts and attachments</strong> you have not sent yet — kept in memory and discarded when the app is closed.</li>
+</ul>
+<p>You can remove this data at any time by deleting a server in the app or by deleting the app.</p>
+<h2>Network connections</h2>
+<ul>
+<li>The app connects <strong>only</strong> to OpenCode servers that you add yourself (over your local network, Tailscale, or an HTTPS address you provide). Requests go directly from your device to your server; they do not pass through any developer-operated service.</li>
+<li>If you configure a <strong>self-hosted push relay</strong> (optional), the app registers a device token with the relay address you enter so that notifications can reach you when the app is closed. The relay is operated by you or your organisation, not by the developer.</li>
+<li><strong>Push notification payloads</strong> contain the event type and identifiers (server/session/request IDs). <strong>Message excerpts are disabled by default</strong> and are only included if you explicitly enable them in notification settings.</li>
+</ul>
+<h2>Permissions and why they are used</h2>
+<ul>
+<li><strong>Local Network</strong> — used only by the Discovery page to look for OpenCode servers on your local network while the app is in the foreground. No network scanning happens in the background, and you can use manual entry or pairing links instead.</li>
+<li><strong>Camera</strong> — used only to scan the pairing QR code printed by <code>opencode pair</code>. You can paste the pairing link instead.</li>
+<li><strong>Notifications</strong> — used to alert you about permission requests, forms, and session results. You can turn notifications off in iOS Settings.</li>
+</ul>
+<h2>Children</h2>
+<p>The app is a developer tool and is not directed to children. It does not collect personal information from anyone, including children.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the updated version will be published at this URL with a new &quot;last updated&quot; date.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: <strong><a href="mailto:zhatin@hotmail.com">zhatin@hotmail.com</a></strong></p>
+</section>
+<section class="lang" id="lang-zh-Hans" lang="zh-Hans" hidden>
+<p><em>最后更新：2026 年 11 月 29 日</em></p>
+<p>OpenConnector 是 OpenCode 的 iOS 客户端。OpenCode 是运行在你自己电脑或服务器上的开源 AI 编码代理。本政策说明 App 如何处理你的信息。</p>
+<h2>摘要</h2>
+<ul>
+<li><strong>我们不收集你的数据。</strong> App 不含统计、广告或崩溃上报 SDK，也不会向开发者发送任何内容。</li>
+<li><strong>服务器凭据只保存在你的设备上</strong>（iOS 钥匙串），并且只发送给你配置的服务器。</li>
+<li><strong>我们不跨 App 或网站追踪你。</strong></li>
+</ul>
+<h2>App 在设备上保存的信息</h2>
+<ul>
+<li><strong>服务器凭据</strong>（服务器地址、用户名、密码或配对令牌）——保存在 iOS 钥匙串中，绝不上传开发者。</li>
+<li><strong>服务器与会话元数据</strong>（服务器名称、App 内显示的会话列表）与<strong>设置</strong>（通知规则、静默时段、字号等）——保存在 App 本地数据库。</li>
+<li><strong>尚未发送的提示词草稿与附件</strong>——仅保存在内存中，关闭 App 即丢弃。</li>
+</ul>
+<p>你可以随时在 App 内删除服务器，或删除 App 来清除这些数据。</p>
+<h2>网络连接</h2>
+<ul>
+<li>App <strong>只</strong>连接你自己添加的 OpenCode 服务器（局域网、Tailscale，或你提供的 HTTPS 地址）。请求由你的设备直达你的服务器，不经过任何开发者运营的服务。</li>
+<li>如果你配置了<strong>自托管推送中继</strong>（可选），App 会向你填写的地址注册设备令牌，以便在 App 关闭时收到提醒。中继由你或你的组织运营，而非开发者。</li>
+<li><strong>推送载荷</strong>只包含事件类型与标识（服务器 / 会话 / 请求 ID）。<strong>消息摘录默认关闭</strong>，只有你在通知设置中明确开启时才会包含。</li>
+</ul>
+<h2>权限与用途</h2>
+<ul>
+<li><strong>本地网络</strong>——仅用于「发现」页在前台时查找局域网内的 OpenCode 服务器；不做后台扫描。也可以改用「手动添加」或配对链接。</li>
+<li><strong>相机</strong>——仅用于扫描 <code>opencode pair</code> 打印的配对二维码；也可以粘贴配对链接。</li>
+<li><strong>通知</strong>——用于提醒权限请求、表单与本轮结果；可在 iOS 设置中关闭。</li>
+</ul>
+<h2>儿童</h2>
+<p>本 App 是开发者工具，不面向儿童。它不收集任何人的个人信息，包括儿童。</p>
+<h2>变更</h2>
+<p>本政策如有变更，会在本 URL 发布新版本并更新「最后更新」日期。</p>
+<h2>联系方式</h2>
+<p>关于本政策的问题：<strong><a href="mailto:zhatin@hotmail.com">zhatin@hotmail.com</a></strong></p>
+</section>
+<section class="lang" id="lang-zh-Hant" lang="zh-Hant" hidden>
+<p><em>最後更新：2026 年 11 月 29 日</em></p>
+<p>OpenConnector 是 OpenCode 的 iOS 用戶端。OpenCode 是執行於你自己電腦或伺服器上的開源 AI 編碼代理。本政策說明 App 如何處理你的資訊。</p>
+<h2>摘要</h2>
+<ul>
+<li><strong>我們不收集你的資料。</strong> App 不含統計、廣告或當機回報 SDK，也不會向開發者傳送任何內容。</li>
+<li><strong>伺服器憑證只保存在你的裝置上</strong>（iOS 鑰匙圈），並且只傳送給你設定的伺服器。</li>
+<li><strong>我們不跨 App 或網站追蹤你。</strong></li>
+</ul>
+<h2>App 在裝置上儲存的資訊</h2>
+<ul>
+<li><strong>伺服器憑證</strong>（伺服器位址、使用者名稱、密碼或配對權杖）——保存在 iOS 鑰匙圈中，絕不上傳開發者。</li>
+<li><strong>伺服器與工作階段中繼資料</strong>（伺服器名稱、App 內顯示的工作階段清單）與<strong>設定</strong>（通知規則、靜音時段、字級等）——保存在 App 本機資料庫。</li>
+<li><strong>尚未傳送的提示詞草稿與附件</strong>——僅保存在記憶體中，關閉 App 即捨棄。</li>
+</ul>
+<p>你可以隨時在 App 內刪除伺服器，或移除 App 來清除這些資料。</p>
+<h2>網路連線</h2>
+<ul>
+<li>App <strong>只</strong>連線你自己加入的 OpenCode 伺服器（區網、Tailscale，或你提供的 HTTPS 位址）。請求由你的裝置直達你的伺服器，不經過任何開發者營運的服務。</li>
+<li>如果你設定了<strong>自架推送中繼</strong>（可選），App 會向你填寫的位址註冊裝置權杖，以便在 App 關閉時收到提醒。中繼由你或你的組織營運，而非開發者。</li>
+<li><strong>推送內容</strong>只包含事件類型與識別碼（伺服器 / 工作階段 / 請求 ID）。<strong>訊息摘錄預設關閉</strong>，只有你在通知設定中明確開啟時才會包含。</li>
+</ul>
+<h2>權限與用途</h2>
+<ul>
+<li><strong>本機網路</strong>——僅用於「探索」頁在前景時尋找區網內的 OpenCode 伺服器；不做背景掃描。也可以改用「手動新增」或配對連結。</li>
+<li><strong>相機</strong>——僅用於掃描 <code>opencode pair</code> 列印的配對 QR 碼；也可以貼上配對連結。</li>
+<li><strong>通知</strong>——用於提醒權限請求、表單與本輪結果；可在 iOS 設定中關閉。</li>
+</ul>
+<h2>兒童</h2>
+<p>本 App 是開發者工具，並非針對兒童設計。它不收集任何人的個人資訊，包括兒童。</p>
+<h2>變更</h2>
+<p>本政策如有變更，會在本 URL 發布新版本並更新「最後更新」日期。</p>
+<h2>聯絡方式</h2>
+<p>關於本政策的問題：<strong><a href="mailto:zhatin@hotmail.com">zhatin@hotmail.com</a></strong></p>
+</section>
+  <footer>
+    OpenConnector is an independent iOS client for OpenCode. Contact:
+    <a href="mailto:zhatin@hotmail.com">zhatin@hotmail.com</a>.
+  </footer>
+</main>
+<script>
+  const buttons = document.querySelectorAll('.switcher button');
+  const sections = document.querySelectorAll('section.lang');
+  buttons.forEach(button => button.addEventListener('click', () => {
+    const target = button.dataset.lang;
+    buttons.forEach(b => b.classList.toggle('active', b === button));
+    sections.forEach(s => { s.hidden = s.id !== 'lang-' + target; });
+    document.documentElement.lang = target;
+  }));
+</script>
+</body>
+</html>
